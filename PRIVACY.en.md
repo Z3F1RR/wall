@@ -2,7 +2,7 @@
 
 # Data and permissions for wall. and wall. Icons
 
-Version 1.1.0 · December 30, 2026
+Version 1.1.8 · December 30, 2026
 
 ## Where data is processed
 
@@ -10,7 +10,7 @@ wall. processes data on your device. It does not request internet access. Androi
 
 ## What wall. uses
 
-**Wallpapers and clocks.** wall. stores appearance settings, your selected city and the app that opens when you tap a clock. It uses the system time zone. Animations use touch input and the gravity sensor or accelerometer. The app does not record a history of touches or movement.
+**Wallpapers and clocks.** wall. stores appearance settings, your selected city and the app that opens when you tap a clock. Clocks use the system time zone and the time zone of your home city. Animations use touch input and the gravity sensor or accelerometer. The app does not record a history of touches or movement.
 
 **Photos.** You select an individual image in the system picker. The app can store separate processed copies and thumbnails for the home and lock screens in its internal storage. A new photo replaces the copy for that screen. Switching to another wallpaper style keeps those files. The original does not change.
 
@@ -34,4 +34,4 @@ Settings, cache keys and photo copies remain until they are replaced, you clear 
 
 ## Supporting development
 
-If you tap Open CloudTips, wall. passes the public recipient URL and the selected amount to an external app. The link does not include user or device IDs or your app list. Your browser and CloudTips handle the payment. wall. does not receive card details or confirmation of a completed payment. All features are available without donating.
+Tapping “Support wall.” opens CloudTips in your browser. The link contains no amount, user or device identifiers, or list of installed apps. You choose the amount on CloudTips. The app receives no card details or payment information. All features are free.
