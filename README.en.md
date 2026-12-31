@@ -4,12 +4,12 @@
 
 **wall.** brings live wallpapers, clocks, a calendar and icons together on Android.
 
-It starts with “I’ll just change my wallpaper.” By 2 a.m. you’re still trying to decide which shade of burgundy suits the calculator.
+There are 11 live scenes, 24 palettes and a color editor. You can also use your own photo or video and let the whole home screen pick up its colors.
 
-wall. can pick colors for your whole home screen from the wallpaper itself. There are 11 live scenes, or you can use your own photo or a short video. And if you’re still wide awake, there are 24 palettes and a color editor.
+Even an 8:30 a.m. meeting can look fucking gorgeous. The trick is to admire it in your calendar and never join the call.
 
 ![Wallpaper picker, stacked clock and calendar](media/wall-details-en.webp)
 
-Android 8.1+ · Full icon packs and individual shortcuts depend on your launcher. Video requires compatible codecs.
+Android 8.1+ · Full icon packs and individual shortcuts depend on your launcher.
 
 [Support wall.](https://pay.cloudtips.ru/p/1ab2c589)　·　[Report a bug](https://github.com/Z3F1RR/wall/issues/new)　·　[Privacy and permissions](PRIVACY.en.md)
