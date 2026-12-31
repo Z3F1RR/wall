@@ -4,8 +4,10 @@
 
 **wall.** · Live wallpapers, clocks, calendar and icons for Android 8.1+
 
-![Opal with a stacked clock, the tree poster with a poster-style clock, and Delta with a calendar and the Ink effect](media/wall-scenes-en.webp)
+![Tree poster with a stacked clock. Delta with the Ink effect and a poster-style monthly calendar](media/wall-scenes-en.webp)
 
-![Print settings on Venus, clock settings on Atrio and calendar settings on Silk](media/wall-details-en.webp)
+![Wallpaper and palette settings on Prism. Icon color and shape settings on Liquid](media/wall-controls-en.webp)
+
+![Poster-style clock settings on Atrio and a daily schedule on Silk](media/wall-details-en.webp)
 
 [Support wall.](https://pay.cloudtips.ru/p/1ab2c589)　·　[Report a bug](https://github.com/Z3F1RR/wall/issues/new)　·　[Privacy and permissions](PRIVACY.en.md)

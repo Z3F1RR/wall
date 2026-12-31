@@ -4,8 +4,10 @@
 
 **wall.** · Живые обои, часы, календарь и иконки для Android 8.1+
 
-![Opal с вертикальными часами, дерево с постерными часами и Delta с календарём и эффектом «Растр»](media/wall-scenes.webp)
+![Постер с деревом и вертикальными часами. Delta с эффектом «Растр» и постерным календарём на месяц](media/wall-scenes.webp)
 
-![Настройки печати на Венере, часов на Atrio и календаря на Silk](media/wall-details.webp)
+![Выбор обоев и палитры на Prism. Настройка цвета и формы иконок на Liquid](media/wall-controls.webp)
+
+![Постерные часы на Atrio и расписание дня на Silk](media/wall-details.webp)
 
 [Поддержать wall.](https://pay.cloudtips.ru/p/1ab2c589)　·　[Сообщить об ошибке](https://github.com/Z3F1RR/wall/issues/new)　·　[Данные и разрешения](PRIVACY.md)
